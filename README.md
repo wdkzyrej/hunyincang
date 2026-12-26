@@ -166,7 +166,6 @@ apksigner verify --verbose app/build/outputs/apk/release/app-release.apk
 | 文件 | 说明 |
 | --- | --- |
 | `混音舱_1.2.apk` | 安装包（2026-12-17 更新的 release 构建），5,656,061 字节，SHA-256 `ffc28992e17039714442191977a4dbad08b123a966e88a492cfd34ee0689c1f2` |
-| `HunyinCang-Developer-Docs-v1.0.pdf` | 开发者技术文档 v1.0，31 页，含架构、核心实现、转码、构建验证与真机验证清单 |
 
 > **本次更新说明**：新安装包与早期 v1.0 文档描述相比，版本号仍为 v1.2（versionCode 14），但采用了 R8 压缩（单个 DEX + baseline profile）、新增 x86 ABI（共 4 个 ABI），并引入 DataStore / Coil / OkHttp 等依赖，体积从约 19 MB 降至 5.4 MB。核心的 `libhapticogg.so` 三声道编码器与 `HapticGenerator` 触感链路保持不变。
 
